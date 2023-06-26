@@ -34,6 +34,21 @@ Number of Participants | Price Per Hour | Per Person
 3 | 54 | 18
 4 | 60 | 15
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-2a10f717-7fff-1011-eb04-96f3b18e0b6c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Number of Participants | Price (4 Class Bundle) | Per Person Per Class | Profit Per Hour
+-- | -- | -- | --
+1 | 140 | 35 | 35
+2 | 160 | 20 | 40
+3 | 180 | 15 | 45
+4 | 192 | 12 | 48
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+
 </div></b><!--EndFragment-->
 </body>
 </html>
